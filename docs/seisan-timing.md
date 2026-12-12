@@ -47,21 +47,6 @@ step's last frame — that first quarter of the step is the step/turn into posit
 
 ## Warnings
 
-- **step 9, keyframe 0 is never seen** — it lands at 28.25 s, the same
-  instant as the next frame, because the following frame's `t` (0.25) is at or inside the
-  25% travel window. Give the next frame a larger `t`, or more `beats` to the step.
-- **step 10, keyframe 0 is never seen** — it lands at 33.25 s, the same
-  instant as the next frame, because the following frame's `t` (0.25) is at or inside the
-  25% travel window. Give the next frame a larger `t`, or more `beats` to the step.
-- **step 11, keyframe 0 is never seen** — it lands at 38.50 s, the same
-  instant as the next frame, because the following frame's `t` (0.2) is at or inside the
-  25% travel window. Give the next frame a larger `t`, or more `beats` to the step.
-- **step 14, keyframe 0 is never seen** — it lands at 49.25 s, the same
-  instant as the next frame, because the following frame's `t` (0.2) is at or inside the
-  25% travel window. Give the next frame a larger `t`, or more `beats` to the step.
-- **step 17, keyframe 0 is never seen** — it lands at 59.25 s, the same
-  instant as the next frame, because the following frame's `t` (0.2) is at or inside the
-  25% travel window. Give the next frame a larger `t`, or more `beats` to the step.
 - step 6, keyframe 0 at 16.00 s: hold cut to 0.20 s of the 0.30 s asked
   for (a hold may take at most half the gap to the next frame).
 - step 7, keyframe 0 at 20.00 s: hold cut to 0.20 s of the 0.30 s asked
@@ -111,19 +96,19 @@ step's last frame — that first quarter of the step is the step/turn into posit
 | **24.20** | 8 | 1 (t=0.3) | seisanDachiR + shoteL + haitoR | kime (auto) | 0.30 |  |
 | **25.40** | 8 | 2 (t=0.6) | seisanDachiR + shutoLowL + haitoR | kime (auto) | 0.30 |  |
 | **27.00** | 8 | 3 (t=1) | seisanDachiR + shutoLowL + grabPullR | soft (auto) | — | overrides: head |
-| **28.25** | 9 | 0 (t=0) | seisanDachiL + blockMidL + chamberR | kime (auto) | — | travel from 27.00 |
-| **28.25** | 9 | 1 (t=0.25) | seisanDachiL + punchMidR + guardChestL | kime (auto) | 0.30 |  |
-| **29.25** | 9 | 2 (t=0.45) | seisanDachiL + punchMidL + guardChestR | kime (auto) | 0.30 |  |
+| **28.25** | 9 | 0 (t=0) | seisanDachiL + blockMidL + chamberR | kime (auto) | 0.30 | travel from 27.00 |
+| **29.00** | 9 | 1 (t=0.4) | seisanDachiL + punchMidR + guardChestL | kime (auto) | 0.30 |  |
+| **29.75** | 9 | 2 (t=0.55) | seisanDachiL + punchMidL + guardChestR | kime (auto) | 0.30 |  |
 | **30.50** | 9 | 3 (t=0.7) | seisanDachiL + guardBoth + frontKickR | kime (auto) | 0.30 |  |
 | **32.00** | 9 | 4 (t=1) | seisanDachiR + punchMidR + guardChestL | kime (auto) | 0.30 | look left |
-| **33.25** | 10 | 0 (t=0) | seisanDachiR + blockMidR + chamberL | kime (auto) | — | travel from 32.00 |
-| **33.25** | 10 | 1 (t=0.25) | seisanDachiR + punchMidL + guardChestR | kime (auto) | 0.30 |  |
-| **34.25** | 10 | 2 (t=0.45) | seisanDachiR + punchMidR + guardChestL | kime (auto) | 0.30 |  |
+| **33.25** | 10 | 0 (t=0) | seisanDachiR + blockMidR + chamberL | kime (auto) | 0.30 | travel from 32.00 |
+| **34.00** | 10 | 1 (t=0.4) | seisanDachiR + punchMidL + guardChestR | kime (auto) | 0.30 |  |
+| **34.75** | 10 | 2 (t=0.55) | seisanDachiR + punchMidR + guardChestL | kime (auto) | 0.30 |  |
 | **35.50** | 10 | 3 (t=0.7) | seisanDachiR + guardBoth + frontKickL | kime (auto) | 0.30 |  |
 | **37.00** | 10 | 4 (t=1) | seisanDachiL + punchMidL + guardChestR | kime (auto) | 0.30 | look right |
-| **38.50** | 11 | 0 (t=0) | seisanDachiL + blockMidL + chamberR | kime (auto) | — | travel from 37.00 |
-| **38.50** | 11 | 1 (t=0.2) | seisanDachiL + punchMidR + guardChestL | kime (auto) | 0.30 | travel from 38.20 |
-| **39.28** | 11 | 2 (t=0.38) | seisanDachiL + punchMidL + guardChestR | kime (auto) | 0.30 |  |
+| **38.50** | 11 | 0 (t=0) | seisanDachiL + blockMidL + chamberR | kime (auto) | 0.30 | travel from 37.00 |
+| **39.22** | 11 | 1 (t=0.37) | seisanDachiL + punchMidR + guardChestL | kime (auto) | 0.30 |  |
+| **39.88** | 11 | 2 (t=0.48) | seisanDachiL + punchMidL + guardChestR | kime (auto) | 0.30 |  |
 | **40.48** | 11 | 3 (t=0.58) | seisanDachiL + guardBoth + frontKickR | kime (auto) | 0.30 |  |
 | **41.68** | 11 | 4 (t=0.78) | seisanDachiR + punchMidR + guardChestL | kime (auto) | 0.30 |  |
 | **43.00** | 11 | 5 (t=1) | seiunchinDachi + blockMidL + chamberR | kime (auto) | 0.25 | hold clamped from 0.30; look right |
@@ -133,7 +118,7 @@ step's last frame — that first quarter of the step is the step/turn into posit
 | **46.35** | 13 | 1 (t=0.45) | seisanDachiR + guardChestL + backfistR | kime (auto) | 0.30 |  |
 | **48.00** | 13 | 2 (t=1) | catL + guardBoth | soft (auto) | — |  |
 | **49.25** | 14 | 0 (t=0) | chintoL + guardBoth | soft (auto) | — | travel from 48.00 |
-| **49.25** | 14 | 1 (t=0.2) | ready + guardBoth + frontKickR | kime (auto) | 0.30 | travel from 49.00 |
+| **49.65** | 14 | 1 (t=0.33) | ready + guardBoth + frontKickR | kime (auto) | 0.30 |  |
 | **50.25** | 14 | 2 (t=0.45) | seiunchinDachi + guardBoth | soft (auto) | — |  |
 | **51.25** | 14 | 3 (t=0.65) | seisanDachiR + blockLowR + chamberL | kime (auto) | 0.30 |  |
 | **52.10** | 14 | 4 (t=0.82) | seisanDachiR + blockLowR + punchMidL | kime (auto) | 0.30 |  |
@@ -144,7 +129,7 @@ step's last frame — that first quarter of the step is the step/turn into posit
 | **56.35** | 16 | 1 (t=0.45) | seisanDachiL + guardChestR + backfistL | kime (auto) | 0.30 |  |
 | **58.00** | 16 | 2 (t=1) | catR + guardBoth | soft (auto) | — |  |
 | **59.25** | 17 | 0 (t=0) | chintoR + guardBoth | soft (auto) | — | travel from 58.00 |
-| **59.25** | 17 | 1 (t=0.2) | ready + guardBoth + frontKickL | kime (auto) | 0.30 | travel from 59.00 |
+| **59.65** | 17 | 1 (t=0.33) | ready + guardBoth + frontKickL | kime (auto) | 0.30 |  |
 | **60.25** | 17 | 2 (t=0.45) | seiunchinDachi + guardBoth | soft (auto) | — |  |
 | **61.25** | 17 | 3 (t=0.65) | seisanDachiL + blockLowL + chamberR | kime (auto) | 0.30 |  |
 | **62.10** | 17 | 4 (t=0.82) | seisanDachiL + blockLowL + punchMidR | kime (auto) | 0.30 |  |
