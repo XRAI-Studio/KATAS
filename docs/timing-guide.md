@@ -155,13 +155,11 @@ step begins at 72.00 s but the punch lands at **75.20 s**, so the flash and shou
 seconds early. Moving the kiai onto a specific keyframe is a small engine change — say the word
 and I'll do it rather than you working around it.
 
-**Five keyframes in Seisan are never seen.** Steps 9, 10, 11, 14 and 17 each open with a frame
-whose *next* keyframe is authored at `t` ≤ 0.25, so it collapses into the travel window and the
-opening pose renders for zero time. In step 9 the mid-block at 28.25 s is skipped entirely and
-the body goes straight from the previous step into the punch. Every one is listed in the map's
-**Warnings**. These are almost certainly wrong and want fixing — tell me whether the swallowed
-position should be visible (raise the next `t` / add a beat) or was never meant to be there
-(delete it).
+**Five Seisan keyframes used to be hidden (fixed 2026-12-12).** Steps 9, 10, 11, 14 and 17 each
+opened with a frame whose next keyframe sat inside the travel window (`t` ≤ 0.25), so the
+opening pose rendered for zero time. The next frames were moved later, so the middle block in
+steps 9 to 11 and the Chinto stance in steps 14 and 17 now show. If one of those poses was
+never meant to be there, say so and it can be deleted instead.
 
 ---
 

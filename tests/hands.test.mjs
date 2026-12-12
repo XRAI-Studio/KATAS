@@ -99,7 +99,7 @@ test('overrides still replace the whole joint (unchanged semantics)', () => {
   assert.ok(near(e.x, 0, 1e-9)); assert.ok(near(e.y, 0.3, 1e-9));
 });
 
-test('all five kata timelines sample byte-identically to the pre-Stage-A engine (joints/root/embusen/air)', () => {
+test('all five kata timelines match the golden timeline snapshot (joints/root/embusen/air)', () => {
   const h = createHash('sha256');
   for (const f of KATA_FILES) {
     const tl = buildTimeline(loadKata(f), POSES);
@@ -111,7 +111,7 @@ test('all five kata timelines sample byte-identically to the pre-Stage-A engine 
   }
   // Kata data changes move this hash on purpose; update it in the same commit and say why.
   // Last: Seisan steps 9, 10, 11, 14 and 17 retimed so their opening frames are seen.
-  assert.equal(h.digest('hex'), '6172cf421713456dac4c59b82176a29c0b8ce2caf2945662096a7e9bbcb2a59a');
+  assert.equal(h.digest('hex'), '018ea3541351f9b58474a7b02389d635c7aeb3be1c6b4a5eb6becb8970f206f8');
 });
 
 // ---------------------------------------------------------------------------

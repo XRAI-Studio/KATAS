@@ -118,8 +118,8 @@ step's last frame — that first quarter of the step is the step/turn into posit
 | **46.35** | 13 | 1 (t=0.45) | seisanDachiR + guardChestL + backfistR | kime (auto) | 0.30 |  |
 | **48.00** | 13 | 2 (t=1) | catL + guardBoth | soft (auto) | — |  |
 | **49.25** | 14 | 0 (t=0) | chintoL + guardBoth | soft (auto) | — | travel from 48.00 |
-| **49.65** | 14 | 1 (t=0.33) | ready + guardBoth + frontKickR | kime (auto) | 0.30 |  |
-| **50.25** | 14 | 2 (t=0.45) | seiunchinDachi + guardBoth | soft (auto) | — |  |
+| **49.75** | 14 | 1 (t=0.35) | ready + guardBoth + frontKickR | kime (auto) | 0.30 |  |
+| **50.50** | 14 | 2 (t=0.5) | seiunchinDachi + guardBoth | soft (auto) | — |  |
 | **51.25** | 14 | 3 (t=0.65) | seisanDachiR + blockLowR + chamberL | kime (auto) | 0.30 |  |
 | **52.10** | 14 | 4 (t=0.82) | seisanDachiR + blockLowR + punchMidL | kime (auto) | 0.30 |  |
 | **53.00** | 14 | 5 (t=1) | seiunchinDachi + blockMidR + chamberL | kime (auto) | 0.25 | hold clamped from 0.30; look left |
@@ -129,8 +129,8 @@ step's last frame — that first quarter of the step is the step/turn into posit
 | **56.35** | 16 | 1 (t=0.45) | seisanDachiL + guardChestR + backfistL | kime (auto) | 0.30 |  |
 | **58.00** | 16 | 2 (t=1) | catR + guardBoth | soft (auto) | — |  |
 | **59.25** | 17 | 0 (t=0) | chintoR + guardBoth | soft (auto) | — | travel from 58.00 |
-| **59.65** | 17 | 1 (t=0.33) | ready + guardBoth + frontKickL | kime (auto) | 0.30 |  |
-| **60.25** | 17 | 2 (t=0.45) | seiunchinDachi + guardBoth | soft (auto) | — |  |
+| **59.75** | 17 | 1 (t=0.35) | ready + guardBoth + frontKickL | kime (auto) | 0.30 |  |
+| **60.50** | 17 | 2 (t=0.5) | seiunchinDachi + guardBoth | soft (auto) | — |  |
 | **61.25** | 17 | 3 (t=0.65) | seisanDachiL + blockLowL + chamberR | kime (auto) | 0.30 |  |
 | **62.10** | 17 | 4 (t=0.82) | seisanDachiL + blockLowL + punchMidR | kime (auto) | 0.30 |  |
 | **63.00** | 17 | 5 (t=1) | seiunchinDachi + blockMidL + chamberR | kime (auto) | 0.25 | hold clamped from 0.30; look right |
