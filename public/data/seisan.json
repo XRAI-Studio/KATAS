@@ -89,8 +89,8 @@
       "embusen": { "x": -0.9, "z": 0.4, "facing": 4.7124 },
       "keyframes": [
         { "t": 0, "stance": "seisanDachiL", "arms": ["blockMidL", "chamberR"] },
-        { "t": 0.25, "stance": "seisanDachiL", "arms": ["punchMidR", "guardChestL"] },
-        { "t": 0.45, "stance": "seisanDachiL", "arms": ["punchMidL", "guardChestR"] },
+        { "t": 0.4, "stance": "seisanDachiL", "arms": ["punchMidR", "guardChestL"] },
+        { "t": 0.55, "stance": "seisanDachiL", "arms": ["punchMidL", "guardChestR"] },
         { "t": 0.7, "stance": "seisanDachiL", "arms": ["guardBoth"], "legs": ["frontKickR"] },
         { "t": 1, "stance": "seisanDachiR", "arms": ["punchMidR", "guardChestL"] }
       ],
@@ -100,8 +100,8 @@
       "embusen": { "x": 0.0, "z": 0.4, "facing": 1.5708 },
       "keyframes": [
         { "t": 0, "stance": "seisanDachiR", "arms": ["blockMidR", "chamberL"] },
-        { "t": 0.25, "stance": "seisanDachiR", "arms": ["punchMidL", "guardChestR"] },
-        { "t": 0.45, "stance": "seisanDachiR", "arms": ["punchMidR", "guardChestL"] },
+        { "t": 0.4, "stance": "seisanDachiR", "arms": ["punchMidL", "guardChestR"] },
+        { "t": 0.55, "stance": "seisanDachiR", "arms": ["punchMidR", "guardChestL"] },
         { "t": 0.7, "stance": "seisanDachiR", "arms": ["guardBoth"], "legs": ["frontKickL"] },
         { "t": 1, "stance": "seisanDachiL", "arms": ["punchMidL", "guardChestR"] }
       ],
@@ -111,8 +111,8 @@
       "embusen": { "x": 0, "z": 1.2, "facing": 0 },
       "keyframes": [
         { "t": 0, "stance": "seisanDachiL", "arms": ["blockMidL", "chamberR"] },
-        { "t": 0.2, "stance": "seisanDachiL", "arms": ["punchMidR", "guardChestL"] },
-        { "t": 0.38, "stance": "seisanDachiL", "arms": ["punchMidL", "guardChestR"] },
+        { "t": 0.37, "stance": "seisanDachiL", "arms": ["punchMidR", "guardChestL"] },
+        { "t": 0.48, "stance": "seisanDachiL", "arms": ["punchMidL", "guardChestR"] },
         { "t": 0.58, "stance": "seisanDachiL", "arms": ["guardBoth"], "legs": ["frontKickR"] },
         { "t": 0.78, "stance": "seisanDachiR", "arms": ["punchMidR", "guardChestL"] },
         { "t": 1, "stance": "seiunchinDachi", "arms": ["blockMidL", "chamberR"] }
@@ -140,8 +140,8 @@
       "embusen": { "x": -0.2, "z": 1.3, "facing": 0 },
       "keyframes": [
         { "t": 0, "stance": "chintoL", "arms": ["guardBoth"] },
-        { "t": 0.2, "stance": "ready", "arms": ["guardBoth"], "legs": ["frontKickR"] },
-        { "t": 0.45, "stance": "seiunchinDachi", "arms": ["guardBoth"] },
+        { "t": 0.35, "stance": "ready", "arms": ["guardBoth"], "legs": ["frontKickR"] },
+        { "t": 0.5, "stance": "seiunchinDachi", "arms": ["guardBoth"] },
         { "t": 0.65, "stance": "seisanDachiR", "arms": ["blockLowR", "chamberL"] },
         { "t": 0.82, "stance": "seisanDachiR", "arms": ["blockLowR", "punchMidL"] },
         { "t": 1, "stance": "seiunchinDachi", "arms": ["blockMidR", "chamberL"] }
@@ -169,8 +169,8 @@
       "embusen": { "x": 0.1, "z": 1.4, "facing": 0 },
       "keyframes": [
         { "t": 0, "stance": "chintoR", "arms": ["guardBoth"] },
-        { "t": 0.2, "stance": "ready", "arms": ["guardBoth"], "legs": ["frontKickL"] },
-        { "t": 0.45, "stance": "seiunchinDachi", "arms": ["guardBoth"] },
+        { "t": 0.35, "stance": "ready", "arms": ["guardBoth"], "legs": ["frontKickL"] },
+        { "t": 0.5, "stance": "seiunchinDachi", "arms": ["guardBoth"] },
         { "t": 0.65, "stance": "seisanDachiL", "arms": ["blockLowL", "chamberR"] },
         { "t": 0.82, "stance": "seisanDachiL", "arms": ["blockLowL", "punchMidR"] },
         { "t": 1, "stance": "seiunchinDachi", "arms": ["blockMidL", "chamberR"] }

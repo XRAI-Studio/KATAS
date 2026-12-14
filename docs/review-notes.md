@@ -14,8 +14,11 @@ Movement timing is the current focus, on **Seisan** only. Two companion files:
   names, ease and hold, generated from the engine. Scrub to a moment, find the row, cite it.
   Regenerate with `node tools/timing-map.mjs seisan > docs/seisan-timing.md`.
 
-Its **Warnings** section already lists real problems: five keyframes that never render (steps 9,
-10, 11, 14, 17) and nine holds cut short. Confirm or correct those and they get fixed first.
+Its **Warnings** section lists nine holds cut short; they are small (most lose 0.05 s) and wait
+on your timing notes. The five keyframes that never rendered (steps 9, 10, 11, 14, 17: the
+middle block before the punches, and the Chinto stance before the front kick) were fixed on
+2026-12-12 by moving the next frame past the travel window. Check those steps in the viewer
+and say if the rhythm feels wrong.
 
 ## Citing a moment
 
